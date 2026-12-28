@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arena One | Football Stadium</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;900&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="#home">
+        <span class="brand-mark">A</span>
+        ARENA ONE
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#matches">Matches</a>
+        <a href="#tickets">Tickets</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit Us</a>
+    </nav>
+
+    <a class="header-cta" href="#tickets">GET TICKETS ↗</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">THE HOME OF GREAT FOOTBALL</p>
+
+        <h1>FEEL THE<br><span>GAME.</span></h1>
+
+        <p class="hero-copy">
+            One stadium. One heartbeat. Thousands of voices.
+            Make every matchday unforgettable.
+        </p>
+
+        <a href="#matches" class="btn">EXPLORE MATCHES →</a>
+    </div>
+</section>
+
+<section class="section" id="matches">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">DON'T MISS A MOMENT</p>
+            <h2>UPCOMING FIXTURES</h2>
+        </div>
+    </div>
+
+    <div class="match-card">
+        <div class="match-date">
+            <strong>18</strong>
+            <span>JAN 2027</span>
+        </div>
+
+        <div class="match-teams">
+            <h3>ARENA FC</h3>
+            <span>VS</span>
+            <h3>ROYAL CITY</h3>
+        </div>
+
+        <div class="match-info">
+            <strong>LEAGUE NIGHT</strong>
+            <span>7:30 PM</span>
+        </div>
+
+        <a href="#tickets" class="match-arrow">↗</a>
+    </div>
+
+    <div class="match-card">
+        <div class="match-date">
+            <strong>25</strong>
+            <span>JAN 2027</span>
+        </div>
+
+        <div class="match-teams">
+            <h3>ARENA FC</h3>
+            <span>VS</span>
+            <h3>BLUE UNITED</h3>
+        </div>
+
+        <div class="match-info">
+            <strong>CUP MATCH</strong>
+            <span>6:00 PM</span>
+        </div>
+
+        <a href="#tickets" class="match-arrow">↗</a>
+    </div>
+
+</section>
+
+<section class="stadium-banner" id="visit">
+    <div class="banner-content">
+        <p class="eyebrow">MORE THAN A STADIUM</p>
+
+        <h2>WHERE LEGENDS<br>ARE <span>MADE.</span></h2>
+
+        <p>
+            Experience football like never before.
+            This is your home for unforgettable moments.
+        </p>
+
+        <a href="#gallery" class="btn">EXPLORE THE ARENA ↗</a>
+    </div>
+</section>
+
+<section class="section" id="gallery">
+    <div class="section-heading">
+        <h2>THE ARENA IN FRAMES</h2>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1000&q=85" alt="Football stadium">
+
+        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1000&q=85" alt="Football pitch">
+
+        <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1000&q=85" alt="Football action">
+    </div>
+</section>
+
+<section class="ticket-section" id="tickets">
+
+    <div class="ticket-copy">
+        <p class="eyebrow">YOUR SEAT IS WAITING</p>
+        <h2>BE THERE.<br><span>LIVE IT.</span></h2>
+
+        <p>
+            Don't watch the moments happen.
+            Be part of them.
+        </p>
+    </div>
+
+    <form class="ticket-form" id="ticketForm">
+
+        <label for="matchSelect">SELECT MATCH</label>
+
+        <select id="matchSelect" required>
+            <option value="">Choose a match</option>
+            <option>Arena FC vs Royal City</option>
+            <option>Arena FC vs Blue United</option>
+        </select>
+
+        <label for="ticketCount">NUMBER OF TICKETS</label>
+
+        <select id="ticketCount">
+            <option value="1">1 Ticket</option>
+            <option value="2">2 Tickets</option>
+            <option value="3">3 Tickets</option>
+            <option value="4">4 Tickets</option>
+        </select>
+
+        <label for="email">EMAIL ADDRESS</label>
+
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <button type="submit" class="btn">
+            BOOK MY TICKET →
+        </button>
+
+        <p id="formMessage"></p>
+
+        <small>Demo booking only. No payment will be taken.</small>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <h2>ARENA ONE</h2>
+    <p>THE GAME BRINGS US TOGETHER.</p>
+    <p>© 2027 ARENA ONE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

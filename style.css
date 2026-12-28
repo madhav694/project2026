@@ -1,0 +1,488 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f4f3ed;
+    color: #171914;
+}
+
+/* HEADER */
+
+.site-header {
+    height: 80px;
+    padding: 0 7%;
+    background: #101510;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+    color: white;
+}
+
+.brand-mark {
+    background: #c9f31d;
+    color: black;
+    padding: 5px 12px;
+}
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.nav a:hover {
+    color: #c9f31d;
+}
+
+.header-cta {
+    background: #c9f31d;
+    color: black;
+    padding: 13px 18px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* HERO SECTION */
+
+.hero {
+    height: 650px;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.85),
+            rgba(0,0,0,0.2)
+        ),
+        url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=2200&q=90");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: #c9f31d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 120px;
+    line-height: 0.85;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: #c9f31d;
+}
+
+.hero-copy {
+    margin: 25px 0;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c9f31d;
+    color: black;
+    padding: 16px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 55px;
+}
+
+/* MATCHES */
+
+.match-card {
+    display: grid;
+    grid-template-columns: 100px 1fr 150px 40px;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 15px;
+    border-top: 1px solid #d6d8ce;
+    transition: 0.3s;
+}
+
+.match-card:last-child {
+    border-bottom: 1px solid #d6d8ce;
+}
+
+.match-card:hover {
+    background: #e9eddb;
+}
+
+.match-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.match-date strong {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 40px;
+}
+
+.match-date span {
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.match-teams {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.match-teams h3 {
+    font-size: 12px;
+}
+
+.match-teams span {
+    color: #8d9482;
+    font-size: 11px;
+}
+
+.match-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 11px;
+}
+
+.match-info span {
+    color: #777;
+}
+
+.match-arrow {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+/* STADIUM BANNER */
+
+.stadium-banner {
+    min-height: 550px;
+    padding: 100px 10%;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.9),
+            rgba(0,0,0,0.3)
+        ),
+        url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-content {
+    max-width: 550px;
+}
+
+.banner-content h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 75px;
+    line-height: 0.9;
+    margin-bottom: 25px;
+}
+
+.banner-content h2 span {
+    color: #c9f31d;
+}
+
+.banner-content p:not(.eyebrow) {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.02);
+}
+
+/* TICKET BOOKING */
+
+.ticket-section {
+    background: #182219;
+    color: white;
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.ticket-copy h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 90px;
+    line-height: 0.9;
+}
+
+.ticket-copy h2 span {
+    color: #c9f31d;
+}
+
+.ticket-copy p:not(.eyebrow) {
+    margin-top: 25px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+.ticket-form {
+    background: #f4f3ed;
+    color: black;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket-form label {
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.ticket-form input,
+.ticket-form select {
+    height: 48px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    font-family: inherit;
+}
+
+.ticket-form button {
+    width: 100%;
+}
+
+.ticket-form small {
+    margin-top: 12px;
+    color: #777;
+}
+
+#formMessage {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #42551b;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #0e140f;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.footer h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 35px;
+    color: #c9f31d;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 11px;
+    margin: 15px;
+    color: #aaa;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .site-header {
+        padding: 0 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+        background: none;
+        color: white;
+        border: none;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: #101510;
+        padding: 25px;
+        flex-direction: column;
+        z-index: 10;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 85px;
+    }
+
+    .match-card {
+        grid-template-columns: 65px 1fr 35px;
+    }
+
+    .match-info {
+        grid-column: 2;
+    }
+
+    .ticket-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+
+    .header-cta {
+        font-size: 9px;
+        padding: 10px;
+    }
+
+    .hero {
+        height: 580px;
+        padding: 7%;
+    }
+
+    .hero h1 {
+        font-size: 75px;
+    }
+
+    .section {
+        padding: 65px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .match-card {
+        gap: 10px;
+        padding: 18px 3px;
+    }
+
+    .match-teams {
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .match-teams h3 {
+        font-size: 9px;
+    }
+
+    .stadium-banner {
+        padding: 75px 7%;
+    }
+
+    .banner-content h2 {
+        font-size: 55px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 220px;
+    }
+
+    .ticket-section {
+        padding: 65px 7%;
+    }
+
+    .ticket-copy h2 {
+        font-size: 65px;
+    }
+
+    .ticket-form {
+        padding: 22px;
+    }
+}
